@@ -19,3 +19,6 @@ CI corre lint, typecheck, tests y build en cada carpeta que tenga un `package.js
 ## Sobre mí
 
 <!-- Etapa 0: completá esta sección en tus primeros PRs. Quién sos, qué estudiás y qué te interesa aprender. -->
+cambio 2 rama 1
+cambio 1 en rama 2
+solucionado de conflicto
